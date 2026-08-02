@@ -25,7 +25,7 @@ $(document).ready(function(){
 				"\" type=\"number\" /> </div><div>";
 	
 			html_text += "<div class=\"col-md-7\">";
-			html_text += "<span id=\"show_year_"+year+"\">2025</span>年报废量：";
+			html_text += "<span id=\"show_year_"+year+"\">2026</span>年报废量：";
 			html_text += "<span id=\"zongliang_"+year+"\">0.0</span>";
 			html_text += "× 镀锌率<span id=\"bili_"+year+"\">0.45</span>";
 			html_text += "× 报废率<span id=\"baofei_"+year+"\">0.0</span>";
