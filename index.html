@@ -64,6 +64,8 @@
   .nav nav { display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 15px; }
   .nav nav a { color: var(--muted); text-decoration: none; }
   .nav nav a:hover { color: var(--ink); }
+  .nav nav a.old { border: 1px solid var(--line); border-radius: 999px; padding: 2px 12px; }
+  .nav nav a.old:hover { border-color: var(--muted); }
 
   .btn {
     display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 18px;
@@ -175,6 +177,7 @@
       <a href="#publications">Publications</a>
       <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
+      <a class="old" href="index-2021.html">Old version</a>
     </nav>
   </div>
 </header>
@@ -442,6 +445,7 @@
     </ul>
   </section>
 
+  <!-- Outside work (柠下乐会): hidden until ningxia.live is public. Remove these comment markers to show it.
   <section class="wrap block">
     <div class="music">
       <div>
@@ -452,12 +456,13 @@
       <a class="btn btn-primary" href="https://ningxia.live">ningxia.live →</a>
     </div>
   </section>
+  -->
 </main>
 
 <footer id="contact">
   <div class="wrap">
     <span>Hui Guo · hguo5 [at] ncsu [dot] edu · Sunnyvale, CA</span>
-    <span>Updated November 2026 · <a href="index-2021.html">Previous version</a></span>
+    <span>Updated November 2026 · <a href="index-2021.html">Old version of this site</a></span>
   </div>
 </footer>
 
